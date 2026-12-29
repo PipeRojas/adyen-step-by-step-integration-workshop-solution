@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html
+        lang="en"
+        xmlns:th="http://www.thymeleaf.org"
+        xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+>
+<head>
+    <title layout:title-pattern="$LAYOUT_TITLE - $CONTENT_TITLE">
+        Checkout Demo
+    </title>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+
+    <link
+            rel="stylesheet"
+            href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+            integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
+            crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/css/application.css"/>
+
+    <!-- Step 6 -->
+    <!-- Add Adyen.Web Components/Drop-in stylesheet and embed script -->
+
+    <script src="https://checkoutshopper-live.cdn.adyen.com/checkoutshopper/sdk/6.51.0/adyen.js"
+     integrity="sha384-EFT0bF9tyBZv3DKWj/UtxTZxwtbVjcE2dd8DvLYf6Tl2nLKr0nvDClmTtE6YRlYh"
+     crossorigin="anonymous"></script>
+
+    <link rel="stylesheet"
+        href="https://checkoutshopper-live.cdn.adyen.com/checkoutshopper/sdk/6.51.0/adyen.css"
+        integrity="sha384-bsZ6v+NHQAtbhmqDutuebMCLR9M0YOEcokgpr1aI2OSvX6guNuBSrqOhdDgesFXX"
+        crossorigin="anonymous">
+
+</head>
+<body>
+<header id="header">
+    <a href="/">
+        <img src="/images/mystore-logo.svg" alt=""/>
+    </a>
+</header>
+<div class="container">
+    <th:block layout:fragment="content"/>
+</div>
+</body>
+</html>
